@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela Periódica</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        /* Estilos para a grade principal da tabela */
+        .periodic-table-grid {
+            display: grid;
+            grid-template-columns: repeat(18, minmax(0, 1fr));
+            gap: 4px;
+        }
+
+        /* Estilo base para cada célula de elemento */
+        .element {
+            min-height: 80px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-size: 0.75rem; /* Reduz o tamanho da fonte para caber melhor */
+        }
+        
+        .symbol {
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+        
+        /* Ajustes para telas menores */
+        @media (max-width: 768px) {
+            .periodic-table-grid {
+                gap: 2px;
+            }
+            .element {
+                min-height: 50px;
+                font-size: 0.5rem;
+            }
+            .symbol {
+                font-size: 0.7rem;
+            }
+        }
+    </style>
+</head>
+<body class="bg-light">
+<header>
+    <h1>Projeto Web</h1>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="eu.html">Sobre mim</a></li>
+        <li>
+          <a href="#">Meus projetos</a>
+          <ul class="submenu">
+            <li><a href="tabelas.html">Tabelas</a></li>
+            <li><a href="listas.html">Listas</a></li>
+            <li><a href="formulario.html">Formulários</a></li>
+            <li><a href="menus.html">Menus</a></li>
+            <li><a href="petshop.html">PetShop</a></li>
+            <li><a href="cards.html">Cards</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="periodica.html">Tabela periodica</a></li>
+            <li><a href="jogos.html">Jogos</a></li>
+            <li><a href="biografia.html">Biografia lattes</a></li>
+            <li><a href="biblioteca.html">Biblioteca digital</a></li>
+            <li><a href="fotografia.html">Fotografia</a></li>
+            <li><a href="hotel.html">Hotel fazenda</a></li>
+          </ul>
+        </li>
+        <li><a href="contatos.html">Contatos</a></li>
+        </ul>
+    </nav>
+  </header>
+<div class="container my-5">
+    <h1 class="text-center mb-4">Tabela Periódica dos Elementos</h1>
+
+    <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+        <span class="badge bg-success">Não Metal</span>
+        <span class="badge bg-primary">Gás Nobre</span>
+        <span class="badge bg-warning">Metal Alcalino</span>
+        <span class="badge text-dark" style="background-color: #ffc1077e;">Metal Alcalino Terroso</span>
+        <span class="badge" style="background-color: #dc354588;">Metal de Transição</span>
+        <span class="badge bg-info text-dark">Outro Metal</span>
+        <span class="badge bg-secondary">Semimetal</span>
+        <span class="badge" style="background-color: #c0c0c0;">Lantanídeo</span>
+        <span class="badge" style="background-color: #a9a9a9;">Actinídeo</span>
+        <span class="badge bg-light text-dark border">Propriedades Desconhecidas</span>
+    </div>
+
+    <div class="periodic-table-grid">
+        <div class="element border bg-success" style="grid-row: 1; grid-column: 1;"><span class="symbol">H</span><span>Hidrogênio</span></div>
+        <div class="element border bg-primary text-white" style="grid-row: 1; grid-column: 18;"><span class="symbol">He</span><span>Hélio</span></div>
+
+        <div class="element border bg-warning" style="grid-row: 2; grid-column: 1;"><span class="symbol">Li</span><span>Lítio</span></div>
+        <div class="element border" style="grid-row: 2; grid-column: 2; background-color: #ffc1077e;"><span class="symbol">Be</span><span>Berílio</span></div>
+        <div class="element border bg-secondary" style="grid-row: 2; grid-column: 13;"><span class="symbol">B</span><span>Boro</span></div>
+        <div class="element border bg-success" style="grid-row: 2; grid-column: 14;"><span class="symbol">C</span><span>Carbono</span></div>
+        <div class="element border bg-success" style="grid-row: 2; grid-column: 15;"><span class="symbol">N</span><span>Nitrogênio</span></div>
+        <div class="element border bg-success" style="grid-row: 2; grid-column: 16;"><span class="symbol">O</span><span>Oxigênio</span></div>
+        <div class="element border bg-success" style="grid-row: 2; grid-column: 17;"><span class="symbol">F</span><span>Flúor</span></div>
+        <div class="element border bg-primary text-white" style="grid-row: 2; grid-column: 18;"><span class="symbol">Ne</span><span>Neônio</span></div>
+
+        <div class="element border bg-warning" style="grid-row: 3; grid-column: 1;"><span class="symbol">Na</span><span>Sódio</span></div>
+        <div class="element border" style="grid-row: 3; grid-column: 2; background-color: #ffc1077e;"><span class="symbol">Mg</span><span>Magnésio</span></div>
+        <div class="element border bg-info text-dark" style="grid-row: 3; grid-column: 13;"><span class="symbol">Al</span><span>Alumínio</span></div>
+        <div class="element border bg-secondary" style="grid-row: 3; grid-column: 14;"><span class="symbol">Si</span><span>Silício</span></div>
+        <div class="element border bg-success" style="grid-row: 3; grid-column: 15;"><span class="symbol">P</span><span>Fósforo</span></div>
+        <div class="element border bg-success" style="grid-row: 3; grid-column: 16;"><span class="symbol">S</span><span>Enxofre</span></div>
+        <div class="element border bg-success" style="grid-row: 3; grid-column: 17;"><span class="symbol">Cl</span><span>Cloro</span></div>
+        <div class="element border bg-primary text-white" style="grid-row: 3; grid-column: 18;"><span class="symbol">Ar</span><span>Argônio</span></div>
+
+        <div class="element border bg-warning" style="grid-row: 4; grid-column: 1;"><span class="symbol">K</span><span>Potássio</span></div>
+        <div class="element border" style="grid-row: 4; grid-column: 2; background-color: #ffc1077e;"><span class="symbol">Ca</span><span>Cálcio</span></div>
+        <div class="element border" style="grid-row: 4; grid-column: 3; background-color: #dc354588;"><span class="symbol">Sc</span><span>Escândio</span></div>
+        <div class="element border" style="grid-row: 4; grid-column: 4; background-color: #dc354588;"><span class="symbol">Ti</span><span>Titânio</span></div>
+        <div class="element border" style="grid-row: 4; grid-column: 5; background-color: #dc354588;"><span class="symbol">V</span><span>Vanádio</span></div>
+        <div class="element border" style="grid-row: 4; grid-column: 6; background-color: #dc354588;"><span class="symbol">Cr</span><span>Crômio</span></div>
+        <div class="element border" style="grid-row: 4; grid-column: 7; background-color: #dc354588;"><span class="symbol">Mn</span><span>Manganês</span></div>
+        <div class="element border" style="grid-row: 4; grid-column: 8; background-color: #dc354588;"><span class="symbol">Fe</span><span>Ferro</span></div>
+        <div class="element border" style="grid-row: 4; grid-column: 9; background-color: #dc354588;"><span class="symbol">Co</span><span>Cobalto</span></div>
+        <div class="element border" style="grid-row: 4; grid-column: 10; background-color: #dc354588;"><span class="symbol">Ni</span><span>Níquel</span></div>
+        <div class="element border" style="grid-row: 4; grid-column: 11; background-color: #dc354588;"><span class="symbol">Cu</span><span>Cobre</span></div>
+        <div class="element border" style="grid-row: 4; grid-column: 12; background-color: #dc354588;"><span class="symbol">Zn</span><span>Zinco</span></div>
+        <div class="element border bg-info text-dark" style="grid-row: 4; grid-column: 13;"><span class="symbol">Ga</span><span>Gálio</span></div>
+        <div class="element border bg-secondary" style="grid-row: 4; grid-column: 14;"><span class="symbol">Ge</span><span>Germânio</span></div>
+        <div class="element border bg-secondary" style="grid-row: 4; grid-column: 15;"><span class="symbol">As</span><span>Arsênio</span></div>
+        <div class="element border bg-success" style="grid-row: 4; grid-column: 16;"><span class="symbol">Se</span><span>Selênio</span></div>
+        <div class="element border bg-success" style="grid-row: 4; grid-column: 17;"><span class="symbol">Br</span><span>Bromo</span></div>
+        <div class="element border bg-primary text-white" style="grid-row: 4; grid-column: 18;"><span class="symbol">Kr</span><span>Criptônio</span></div>
+
+        <div class="element border bg-warning" style="grid-row: 5; grid-column: 1;"><span class="symbol">Rb</span><span>Rubídio</span></div>
+        <div class="element border" style="grid-row: 5; grid-column: 2; background-color: #ffc1077e;"><span class="symbol">Sr</span><span>Estrôncio</span></div>
+        <div class="element border" style="grid-row: 5; grid-column: 3; background-color: #dc354588;"><span class="symbol">Y</span><span>Ítrio</span></div>
+        <div class="element border" style="grid-row: 5; grid-column: 4; background-color: #dc354588;"><span class="symbol">Zr</span><span>Zircônio</span></div>
+        <div class="element border" style="grid-row: 5; grid-column: 5; background-color: #dc354588;"><span class="symbol">Nb</span><span>Nióbio</span></div>
+        <div class="element border" style="grid-row: 5; grid-column: 6; background-color: #dc354588;"><span class="symbol">Mo</span><span>Molibdênio</span></div>
+        <div class="element border" style="grid-row: 5; grid-column: 7; background-color: #dc354588;"><span class="symbol">Tc</span><span>Tecnécio</span></div>
+        <div class="element border" style="grid-row: 5; grid-column: 8; background-color: #dc354588;"><span class="symbol">Ru</span><span>Rutênio</span></div>
+        <div class="element border" style="grid-row: 5; grid-column: 9; background-color: #dc354588;"><span class="symbol">Rh</span><span>Ródio</span></div>
+        <div class="element border" style="grid-row: 5; grid-column: 10; background-color: #dc354588;"><span class="symbol">Pd</span><span>Paládio</span></div>
+        <div class="element border" style="grid-row: 5; grid-column: 11; background-color: #dc354588;"><span class="symbol">Ag</span><span>Prata</span></div>
+        <div class="element border" style="grid-row: 5; grid-column: 12; background-color: #dc354588;"><span class="symbol">Cd</span><span>Cádmio</span></div>
+        <div class="element border bg-info text-dark" style="grid-row: 5; grid-column: 13;"><span class="symbol">In</span><span>Índio</span></div>
+        <div class="element border bg-info text-dark" style="grid-row: 5; grid-column: 14;"><span class="symbol">Sn</span><span>Estanho</span></div>
+        <div class="element border bg-secondary" style="grid-row: 5; grid-column: 15;"><span class="symbol">Sb</span><span>Antimônio</span></div>
+        <div class="element border bg-secondary" style="grid-row: 5; grid-column: 16;"><span class="symbol">Te</span><span>Telúrio</span></div>
+        <div class="element border bg-success" style="grid-row: 5; grid-column: 17;"><span class="symbol">I</span><span>Iodo</span></div>
+        <div class="element border bg-primary text-white" style="grid-row: 5; grid-column: 18;"><span class="symbol">Xe</span><span>Xenônio</span></div>
+
+        <div class="element border bg-warning" style="grid-row: 6; grid-column: 1;"><span class="symbol">Cs</span><span>Césio</span></div>
+        <div class="element border" style="grid-row: 6; grid-column: 2; background-color: #ffc1077e;"><span class="symbol">Ba</span><span>Bário</span></div>
+        <div class="element border" style="grid-row: 6; grid-column: 3; background-color: #c0c0c0;"><span class="small">57-71</span></div>
+        <div class="element border" style="grid-row: 6; grid-column: 4; background-color: #dc354588;"><span class="symbol">Hf</span><span>Hafnio</span></div>
+        <div class="element border" style="grid-row: 6; grid-column: 5; background-color: #dc354588;"><span class="symbol">Ta</span><span>Tântalo</span></div>
+        <div class="element border" style="grid-row: 6; grid-column: 6; background-color: #dc354588;"><span class="symbol">W</span><span>Tungstênio</span></div>
+        <div class="element border" style="grid-row: 6; grid-column: 7; background-color: #dc354588;"><span class="symbol">Re</span><span>Rênio</span></div>
+        <div class="element border" style="grid-row: 6; grid-column: 8; background-color: #dc354588;"><span class="symbol">Os</span><span>Ósmio</span></div>
+        <div class="element border" style="grid-row: 6; grid-column: 9; background-color: #dc354588;"><span class="symbol">Ir</span><span>Irídio</span></div>
+        <div class="element border" style="grid-row: 6; grid-column: 10; background-color: #dc354588;"><span class="symbol">Pt</span><span>Platina</span></div>
+        <div class="element border" style="grid-row: 6; grid-column: 11; background-color: #dc354588;"><span class="symbol">Au</span><span>Ouro</span></div>
+        <div class="element border" style="grid-row: 6; grid-column: 12; background-color: #dc354588;"><span class="symbol">Hg</span><span>Mercúrio</span></div>
+        <div class="element border bg-info text-dark" style="grid-row: 6; grid-column: 13;"><span class="symbol">Tl</span><span>Tálio</span></div>
+        <div class="element border bg-info text-dark" style="grid-row: 6; grid-column: 14;"><span class="symbol">Pb</span><span>Chumbo</span></div>
+        <div class="element border bg-info text-dark" style="grid-row: 6; grid-column: 15;"><span class="symbol">Bi</span><span>Bismuto</span></div>
+        <div class="element border bg-secondary" style="grid-row: 6; grid-column: 16;"><span class="symbol">Po</span><span>Polônio</span></div>
+        <div class="element border bg-success" style="grid-row: 6; grid-column: 17;"><span class="symbol">At</span><span>Ástato</span></div>
+        <div class="element border bg-primary text-white" style="grid-row: 6; grid-column: 18;"><span class="symbol">Rn</span><span>Radônio</span></div>
+
+        <div class="element border bg-warning" style="grid-row: 7; grid-column: 1;"><span class="symbol">Fr</span><span>Frâncio</span></div>
+        <div class="element border" style="grid-row: 7; grid-column: 2; background-color: #ffc1077e;"><span class="symbol">Ra</span><span>Rádio</span></div>
+        <div class="element border" style="grid-row: 7; grid-column: 3; background-color: #a9a9a9;"><span class="small">89-103</span></div>
+        <div class="element border bg-light text-dark" style="grid-row: 7; grid-column: 4;"><span class="symbol">Rf</span><span>Rutherfórdio</span></div>
+        <div class="element border bg-light text-dark" style="grid-row: 7; grid-column: 5;"><span class="symbol">Db</span><span>Dúbnio</span></div>
+        <div class="element border bg-light text-dark" style="grid-row: 7; grid-column: 6;"><span class="symbol">Sg</span><span>Seabórgio</span></div>
+        <div class="element border bg-light text-dark" style="grid-row: 7; grid-column: 7;"><span class="symbol">Bh</span><span>Bóhrio</span></div>
+        <div class="element border bg-light text-dark" style="grid-row: 7; grid-column: 8;"><span class="symbol">Hs</span><span>Hássio</span></div>
+        <div class="element border bg-light text-dark" style="grid-row: 7; grid-column: 9;"><span class="symbol">Mt</span><span>Meitnério</span></div>
+        <div class="element border bg-light text-dark" style="grid-row: 7; grid-column: 10;"><span class="symbol">Ds</span><span>Darmstádio</span></div>
+        <div class="element border bg-light text-dark" style="grid-row: 7; grid-column: 11;"><span class="symbol">Rg</span><span>Roentgênio</span></div>
+        <div class="element border bg-light text-dark" style="grid-row: 7; grid-column: 12;"><span class="symbol">Cn</span><span>Copernício</span></div>
+        <div class="element border bg-light text-dark" style="grid-row: 7; grid-column: 13;"><span class="symbol">Nh</span><span>Nihônio</span></div>
+        <div class="element border bg-light text-dark" style="grid-row: 7; grid-column: 14;"><span class="symbol">Fl</span><span>Fleróvio</span></div>
+        <div class="element border bg-light text-dark" style="grid-row: 7; grid-column: 15;"><span class="symbol">Mc</span><span>Moscóvio</span></div>
+        <div class="element border bg-light text-dark" style="grid-row: 7; grid-column: 16;"><span class="symbol">Lv</span><span>Livermório</span></div>
+        <div class="element border bg-light text-dark" style="grid-row: 7; grid-column: 17;"><span class="symbol">Ts</span><span>Tenesso</span></div>
+        <div class="element border bg-light text-dark" style="grid-row: 7; grid-column: 18;"><span class="symbol">Og</span><span>Oganessônio</span></div>
+    </div>
+    
+    <div class="mt-4">
+        <div class="periodic-table-grid mt-2" style="grid-template-columns: repeat(15, 1fr);">
+            <div class="element border" style="background-color: #c0c0c0;"><span class="symbol">La</span><span>Lantânio</span></div>
+            <div class="element border" style="background-color: #c0c0c0;"><span class="symbol">Ce</span><span>Cério</span></div>
+            <div class="element border" style="background-color: #c0c0c0;"><span class="symbol">Pr</span><span>Praseodímio</span></div>
+            <div class="element border" style="background-color: #c0c0c0;"><span class="symbol">Nd</span><span>Neodímio</span></div>
+            <div class="element border" style="background-color: #c0c0c0;"><span class="symbol">Pm</span><span>Promécio</span></div>
+            <div class="element border" style="background-color: #c0c0c0;"><span class="symbol">Sm</span><span>Samário</span></div>
+            <div class="element border" style="background-color: #c0c0c0;"><span class="symbol">Eu</span><span>Európio</span></div>
+            <div class="element border" style="background-color: #c0c0c0;"><span class="symbol">Gd</span><span>Gadolínio</span></div>
+            <div class="element border" style="background-color: #c0c0c0;"><span class="symbol">Tb</span><span>Térbio</span></div>
+            <div class="element border" style="background-color: #c0c0c0;"><span class="symbol">Dy</span><span>Disprósio</span></div>
+            <div class="element border" style="background-color: #c0c0c0;"><span class="symbol">Ho</span><span>Hólmio</span></div>
+            <div class="element border" style="background-color: #c0c0c0;"><span class="symbol">Er</span><span>Érbio</span></div>
+            <div class="element border" style="background-color: #c0c0c0;"><span class="symbol">Tm</span><span>Túlio</span></div>
+            <div class="element border" style="background-color: #c0c0c0;"><span class="symbol">Yb</span><span>Itérbio</span></div>
+            <div class="element border" style="background-color: #c0c0c0;"><span class="symbol">Lu</span><span>Lutécio</span></div>
+        </div>
+        <div class="periodic-table-grid mt-2" style="grid-template-columns: repeat(15, 1fr);">
+            <div class="element border" style="background-color: #a9a9a9;"><span class="symbol">Ac</span><span>Actínio</span></div>
+            <div class="element border" style="background-color: #a9a9a9;"><span class="symbol">Th</span><span>Tório</span></div>
+            <div class="element border" style="background-color: #a9a9a9;"><span class="symbol">Pa</span><span>Protactínio</span></div>
+            <div class="element border" style="background-color: #a9a9a9;"><span class="symbol">U</span><span>Urânio</span></div>
+            <div class="element border" style="background-color: #a9a9a9;"><span class="symbol">Np</span><span>Neptúnio</span></div>
+            <div class="element border" style="background-color: #a9a9a9;"><span class="symbol">Pu</span><span>Plutônio</span></div>
+            <div class="element border" style="background-color: #a9a9a9;"><span class="symbol">Am</span><span>Amerício</span></div>
+            <div class="element border" style="background-color: #a9a9a9;"><span class="symbol">Cm</span><span>Cúrio</span></div>
+            <div class="element border" style="background-color: #a9a9a9;"><span class="symbol">Bk</span><span>Berquélio</span></div>
+            <div class="element border" style="background-color: #a9a9a9;"><span class="symbol">Cf</span><span>Califórnio</span></div>
+            <div class="element border" style="background-color: #a9a9a9;"><span class="symbol">Es</span><span>Einstênio</span></div>
+            <div class="element border" style="background-color: #a9a9a9;"><span class="symbol">Fm</span><span>Férmio</span></div>
+            <div class="element border" style="background-color: #a9a9a9;"><span class="symbol">Md</span><span>Mendelévio</span></div>
+            <div class="element border" style="background-color: #a9a9a9;"><span class="symbol">No</span><span>Nobélio</span></div>
+            <div class="element border" style="background-color: #a9a9a9;"><span class="symbol">Lr</span><span>Laurêncio</span></div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
